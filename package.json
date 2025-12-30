@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "start": "node init && node app.js"
+  },
   "dependencies": {
     "axios": "^0.26.1",
     "qrcode-terminal": "^0.12.0",
