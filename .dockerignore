@@ -1,0 +1,5 @@
+.git
+node_modules
+npm-debug.log
+.wwebjs_auth
+docker-compose.yml
