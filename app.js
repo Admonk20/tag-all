@@ -3,6 +3,12 @@ const { Client, LocalAuth, MessageMedia } = require("whatsapp-web.js");
 
 const client = new Client({
   authStrategy: new LocalAuth(),
+  // Puppeteer requires extra flags when running as root inside containers.
+  puppeteer: {
+    headless: true,
+    args: ["--no-sandbox", "--disable-setuid-sandbox"],
+    ignoreHTTPSErrors: true,
+  },
 });
 
 client.initialize();
